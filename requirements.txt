@@ -1,7 +1,7 @@
 # Pinned 2026-10-09. yt-dlp matches sermount-web's pin (same proxy-free
 # range fetch rules); runpod matches the whisperx worker.
 runpod==1.12.0
-yt-dlp==2026.8.19
+yt-dlp==2026.11.23
 # The challenge-solver scripts yt-dlp runs in deno (Dockerfile), at the
 # version yt-dlp 2026.08.19 itself requires (its METADATA: yt-dlp-ejs==0.8.0
 # in the default and pin extras). Bump with yt-dlp, never alone.
@@ -13,4 +13,4 @@ pillow==13.0.0
 # and decodes Content-Encoding: br bodies (1.2.1 fixes CVE-2026-111497,
 # "Node2Shell"); certifi 2026.10.23 drops the compromised emSign intermediates.
 brotli==1.2.1
-certifi==2026.10.23
+certifi==2026.11.20
